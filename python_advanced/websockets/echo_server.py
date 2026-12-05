@@ -12,8 +12,7 @@ async def connection_handler(websocket):
 
 async def main():
     # Start the server on localhost at port 8765
-    async with serve(connection_handler, "localhost", 8765):
-        # Run forever until manually stopped (e.g., Ctrl+C)
+    async with serve(connection_handler, "127.0.0.1", 8765):
         await asyncio.Future()
 
 
